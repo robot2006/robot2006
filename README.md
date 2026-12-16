@@ -1,4 +1,4 @@
-# Hi, I'm Robi 👋
+# Hi, I'm RizzMonkey 👋
 
 Hungarian developer and open-source contributor interested in local AI, robotics and building useful tools.
 
