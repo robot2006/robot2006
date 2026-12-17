@@ -10,11 +10,18 @@ Hungarian developer and open-source contributor interested in local AI, robotics
 
 ## Open-source contributions
 
+Merged:
+
 - [PolyStrata](https://github.com/simplexai-labs/PolyStrata/pull/684) - full Hungarian web UI
+- [PolyStrata](https://github.com/simplexai-labs/PolyStrata/pull/812) - Hungarian README, shipped in v0.2.20-poly.16
 - [DashBeam](https://github.com/tonyantony300/dashbeam/pull/398) - Hungarian translation
 - [cleanyourtv](https://github.com/Gathin23/cleanyourtv/pull/4947) - Hungarian README
+
+In review:
+
+- [Win11Debloat](https://github.com/Raphire/Win11Debloat/pull/934) - full Hungarian (hu-HU) translation
 - [basalt](https://github.com/jesdga95/basalt/pull/2827) - Hungarian web UI
-- [Pake](https://github.com/tw93/Pake/pull/1469) - Hungarian README
+- [repomix](https://github.com/yamadashy/repomix/pull/2138) - code fix for read_repomix_output endLine past end of file, with regression tests
 - [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) - Hungarian translation strings
 
 ## Interests
