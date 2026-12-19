@@ -21,7 +21,6 @@ Merged:
 In review:
 
 - [basalt](https://github.com/jesdga95/basalt/pull/2827) - Hungarian web UI
-- [repomix](https://github.com/yamadashy/repomix/pull/2138) - code fix for read_repomix_output endLine past end of file, with regression tests
 - [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) - Hungarian translation strings
 
 ## Interests
