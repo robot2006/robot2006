@@ -21,6 +21,7 @@ Merged:
 In review:
 
 - [basalt](https://github.com/jesdga95/basalt/pull/2827) - Hungarian web UI
+- [PE-bear](https://github.com/hasherezade/pe-bear/pull/88) - full Hungarian translation
 - [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) - Hungarian translation strings
 
 ## Interests
