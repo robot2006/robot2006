@@ -20,10 +20,10 @@ Merged:
 - [cleanyourtv](https://github.com/Gathin23/cleanyourtv/pull/4947) - Hungarian README
 - [Win11Debloat](https://github.com/Raphire/Win11Debloat/pull/934) - full Hungarian (hu-HU) translation
 - [PE-bear](https://github.com/hasherezade/pe-bear/pull/88) - full Hungarian translation
+-  [basalt](https://github.com/jesdga95/basalt/pull/2827) - Hungarian web UI
 
-In review:
+ In review:
 
-- [basalt](https://github.com/jesdga95/basalt/pull/2827) - Hungarian web UI
 - [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) - Hungarian translation strings
 
 ## Interests
