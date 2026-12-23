@@ -26,6 +26,7 @@ Merged:
 
 - [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) - Hungarian translation strings
 - [VERT](https://github.com/VERT-sh/VERT/pull/294) - full Hungarian translation
+- [MarkText](https://github.com/marktext/marktext/pull/6319) - Hungarian localization
 
 ## Interests
 
