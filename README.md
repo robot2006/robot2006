@@ -13,32 +13,14 @@ and hand-crafted 3D experiences that run anywhere - often from a single HTML fil
 
 ## 🚀 Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/robot2006/tank-tower-defense"><img src="assets/card-tank.svg" alt="Tank Tower Defense - offline card tower-defense game with 19 hand-built 3D units" width="100%"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/robot2006/3d-models"><img src="assets/card-models.svg" alt="3D Models - 19 self-contained single-file HTML 3D models" width="100%"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/robot2006/Photoform"><img src="assets/card-photoform.svg" alt="Photoform - rearranges every pixel of one image to resemble another" width="100%"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/robot2006/astra-11"><img src="assets/card-astra.svg" alt="Astra Black Hole - self-contained HTML live wallpaper" width="100%"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/robot2006/BassPlayer"><img src="assets/card-bassplayer.svg" alt="BassPlayer - offline Android music player in Kotlin" width="100%"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/robot2006/1-kb-calculator"><img src="assets/card-calculator.svg" alt="1-kb-calculator - a calculator in FASM assembly in about one kilobyte" width="100%"></a>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/robot2006/tank-tower-defense"><img src="assets/card-tank.svg" alt="Tank Tower Defense - offline card tower-defense game with 19 hand-built 3D units" width="430"></a>
+<a href="https://github.com/robot2006/3d-models"><img src="assets/card-models.svg" alt="3D Models - 19 self-contained single-file HTML 3D models" width="430"></a>
+<a href="https://github.com/robot2006/Photoform"><img src="assets/card-photoform.svg" alt="Photoform - rearranges every pixel of one image to resemble another" width="430"></a>
+<a href="https://github.com/robot2006/astra-11"><img src="assets/card-astra.svg" alt="Astra Black Hole - self-contained HTML live wallpaper" width="430"></a>
+<a href="https://github.com/robot2006/BassPlayer"><img src="assets/card-bassplayer.svg" alt="BassPlayer - offline Android music player in Kotlin" width="430"></a>
+<a href="https://github.com/robot2006/1-kb-calculator"><img src="assets/card-calculator.svg" alt="1-kb-calculator - a calculator in FASM assembly in about one kilobyte" width="430"></a>
+</p>
 
 <div align="center">
 
