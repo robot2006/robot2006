@@ -12,8 +12,6 @@
 
 </div>
 
-<img src="assets/metrics.svg" alt="System metrics - AI core, local inference, audio DSP and offline-first software" width="100%">
-
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## [01] INTERESTS
