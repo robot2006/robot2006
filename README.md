@@ -89,7 +89,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 <h3>Bringing quality Hungarian localization to tools I actually use - every string checked in context, against the consuming code, placeholders and official terminology.</h3>
 
-<img src="assets/timeline.svg" alt="Open-source contribution log - 7 merged pull requests and 3 in review" width="100%">
+<img src="assets/timeline.svg" alt="Open-source contribution log - 8 merged pull requests and 2 in review" width="100%">
 
 ## `[OK] MERGED`
 
@@ -102,6 +102,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 | ★ **Win11Debloat** | Full Hungarian (hu-HU) translation | [#934](https://github.com/Raphire/Win11Debloat/pull/934) |
 | ★ **PE-bear** | Full Hungarian translation | [#88](https://github.com/hasherezade/pe-bear/pull/88) |
 | ★ **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
+| ★ **TwitchDropsMiner** | Missing Hungarian translations | [#1239](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) |
 
 ## `[..] IN_REVIEW`
 
@@ -109,7 +110,6 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 | --- | --- | --- |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
-| **TwitchDropsMiner** | Missing Hungarian translations | [#1239](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) |
 
 <img src="assets/divider.svg" alt="" width="100%">
 
