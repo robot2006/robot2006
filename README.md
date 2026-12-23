@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="RizzMonkey Skynet core terminal - AI systems, offline software and bass music" width="100%">
+<img src="assets/hero.svg?v=8merged2review" alt="RizzMonkey Skynet core terminal - AI systems, offline software and bass music" width="100%">
 
 <br>
 
@@ -89,7 +89,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 <h3>Bringing quality Hungarian localization to tools I actually use - every string checked in context, against the consuming code, placeholders and official terminology.</h3>
 
-<img src="assets/timeline.svg" alt="Open-source contribution log - 8 merged pull requests and 2 in review" width="100%">
+<img src="assets/timeline.svg?v=8merged2review" alt="Open-source contribution log - 8 merged pull requests and 2 in review" width="100%">
 
 ## `[OK] MERGED`
 
