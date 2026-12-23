@@ -6,18 +6,21 @@
 
 `Hungarian developer · open-source contributor · AI in every form`
 
-Exploring local models on my own hardware, frontier models, agents and inference -
-and building offline-first software, browser 3D and useful tools that keep working anywhere.
+<h3>Exploring local models on my own hardware, frontier models, agents and inference -<br>and building offline-first software, browser 3D and useful tools that keep working anywhere.</h3>
+
+`STATUS: ONLINE` · `MODE: BUILD` · `CLOUD DEPENDENCY: ZERO` · `BASS: MAXIMUM`
 
 </div>
+
+<img src="assets/metrics.svg" alt="System metrics - AI core, local inference, audio DSP and offline-first software" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## [01] INTERESTS
 
-<img src="assets/interests.svg" alt="Interests - AI, programming, gaming, audio upscaling, techno, dubstep, drum and bass, bass house and bass garage" width="100%">
+<img src="assets/interests.svg" alt="Interests - local AI, all AI, programming, gaming, audio upscaling, techno, dubstep, drum and bass, bass house and bass garage" width="100%">
 
-<img src="assets/signal.svg" alt="Music signal - techno, dubstep, drum and bass, bass house and bass garage" width="100%">
+<img src="assets/signal.svg" alt="Bass signal - techno, dubstep, drum and bass, bass house and bass garage" width="100%">
 
 <div align="center">
 
@@ -30,7 +33,7 @@ Audio upscaling and restoration included: more life, clarity and weight out of e
 
 ## [02] AI_SYSTEMS
 
-<img src="assets/neural.svg" alt="AI core - local inference, quantization, agents, GGUF and open models" width="100%">
+<img src="assets/neural.svg" alt="AI core neural map - input, quantization, inference, agents and output" width="100%">
 
 <table>
 <tr>
@@ -72,7 +75,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 <div align="center">
 
-`LIVE:` [Photoform demo](https://robot2006.github.io/Photoform/) · [Tank Tower Defense](https://github.com/robot2006/tank-tower-defense) · [3D Models](https://github.com/robot2006/3d-models)
+★ `FEATURED:` [Photoform demo](https://robot2006.github.io/Photoform/) · [Tank Tower Defense](https://github.com/robot2006/tank-tower-defense) · [3D Models](https://github.com/robot2006/3d-models) · [BassPlayer](https://github.com/robot2006/BassPlayer)
 
 </div>
 
@@ -80,30 +83,29 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 ## [04] TECH_STACK
 
-<img src="assets/stack.svg" alt="JavaScript, HTML/CSS, WebGL, Kotlin, Python, FASM, local LLMs, GGUF, Docker, Git, audio DSP and 3D" width="100%">
+<img src="assets/stack.svg" alt="JavaScript, HTML/CSS, WebGL, Kotlin, Python, FASM, local LLMs, GGUF, quantization, agents, inference, Docker, audio DSP, 3D, Git, offline-first, localization and PC hardware" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## [05] OPEN_SOURCE_LOG
 
-Bringing quality Hungarian localization to tools I actually use - every string checked in context,
-against the consuming code, placeholders and official terminology.
+<h3>Bringing quality Hungarian localization to tools I actually use - every string checked in context, against the consuming code, placeholders and official terminology.</h3>
 
 <img src="assets/timeline.svg" alt="Open-source contribution log - 7 merged pull requests and 3 in review" width="100%">
 
-### `[OK] MERGED`
+## `[OK] MERGED`
 
 | Project | Contribution | PR |
 | --- | --- | --- |
-| **PolyStrata** | Full Hungarian web UI | [#684](https://github.com/simplexai-labs/PolyStrata/pull/684) |
-| **PolyStrata** | Hungarian README, shipped in v0.2.20-poly.16 | [#812](https://github.com/simplexai-labs/PolyStrata/pull/812) |
-| **DashBeam** | Complete Hungarian translation | [#398](https://github.com/tonyantony300/dashbeam/pull/398) |
-| **cleanyourtv** | Hungarian README | [#4947](https://github.com/Gathin23/cleanyourtv/pull/4947) |
-| **Win11Debloat** | Full Hungarian (hu-HU) translation | [#934](https://github.com/Raphire/Win11Debloat/pull/934) |
-| **PE-bear** | Full Hungarian translation | [#88](https://github.com/hasherezade/pe-bear/pull/88) |
-| **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
+| ★ **PolyStrata** | Full Hungarian web UI | [#684](https://github.com/simplexai-labs/PolyStrata/pull/684) |
+| ★ **PolyStrata** | Hungarian README, shipped in v0.2.20-poly.16 | [#812](https://github.com/simplexai-labs/PolyStrata/pull/812) |
+| ★ **DashBeam** | Complete Hungarian translation | [#398](https://github.com/tonyantony300/dashbeam/pull/398) |
+| ★ **cleanyourtv** | Hungarian README | [#4947](https://github.com/Gathin23/cleanyourtv/pull/4947) |
+| ★ **Win11Debloat** | Full Hungarian (hu-HU) translation | [#934](https://github.com/Raphire/Win11Debloat/pull/934) |
+| ★ **PE-bear** | Full Hungarian translation | [#88](https://github.com/hasherezade/pe-bear/pull/88) |
+| ★ **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
 
-### `[..] IN_REVIEW`
+## `[..] IN_REVIEW`
 
 | Project | Contribution | PR |
 | --- | --- | --- |
@@ -115,54 +117,7 @@ against the consuming code, placeholders and official terminology.
 
 ## [06] CORE_PRINCIPLES
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**ALL KINDS OF AI**
-
-Local, frontier, open, applied - models, agents, inference and the hardware that runs them.
-
-</td>
-<td width="33%" valign="top">
-
-**OFFLINE-FIRST**
-
-Software that keeps working with no connection, no account and no dependencies.
-
-</td>
-<td width="33%" valign="top">
-
-**GAMING & 3D**
-
-Games and models squeezed into single self-contained HTML files.
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-**BASS MUSIC & AUDIO**
-
-Techno, dubstep, drum & bass, bass house, bass garage - plus audio upscaling and restoration.
-
-</td>
-<td width="33%" valign="top">
-
-**HUNGARIAN LOCALIZATION**
-
-Making great open-source tools speak Hungarian, properly.
-
-</td>
-<td width="33%" valign="top">
-
-**PC HARDWARE**
-
-Maximum performance out of every watt and gigabyte.
-
-</td>
-</tr>
-</table>
+<img src="assets/principles.svg" alt="Core principles - all kinds of AI, offline-first, gaming and 3D, bass and audio, Hungarian localization and PC hardware" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
