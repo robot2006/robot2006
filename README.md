@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="RizzMonkey terminal - AI systems, offline software and bass music" width="100%">
+<img src="assets/hero.svg" alt="RizzMonkey Skynet core terminal - AI systems, offline software and bass music" width="100%">
 
 <br>
 
@@ -8,13 +8,13 @@
 
 <h3>Exploring local models on my own hardware, frontier models, agents and inference -<br>and building offline-first software, browser 3D and useful tools that keep working anywhere.</h3>
 
-`STATUS: ONLINE` · `MODE: BUILD` · `CLOUD DEPENDENCY: ZERO` · `BASS: MAXIMUM`
+`CORE: ONLINE` · `MODE: SKYNET` · `UPLINK: SECURE` · `CLOUD DEPENDENCY: ZERO` · `BASS: MAXIMUM`
 
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## [01] INTERESTS
+## [01] INTEREST_MATRIX
 
 <img src="assets/interests.svg" alt="Interests - local AI, all AI, programming, gaming, audio upscaling, techno, dubstep, drum and bass, bass house and bass garage" width="100%">
 
@@ -29,7 +29,7 @@ Audio upscaling and restoration included: more life, clarity and weight out of e
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## [02] AI_SYSTEMS
+## [02] AI_CORE // NEURAL_SYSTEMS
 
 <img src="assets/neural.svg" alt="AI core neural map - input, quantization, inference, agents and output" width="100%">
 
@@ -61,7 +61,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## [03] FEATURED_PROJECTS
+## [03] DEPLOYED_PROJECTS
 
 <p align="center">
 <a href="https://github.com/robot2006/tank-tower-defense"><img src="assets/card-tank.svg" alt="Tank Tower Defense - offline card tower-defense game with 19 hand-built 3D units" width="430"></a>
@@ -79,7 +79,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## [04] TECH_STACK
+## [04] TECH_LOADOUT
 
 <img src="assets/stack.svg" alt="JavaScript, HTML/CSS, WebGL, Kotlin, Python, FASM, local LLMs, GGUF, quantization, agents, inference, Docker, audio DSP, 3D, Git, offline-first, localization and PC hardware" width="100%">
 
@@ -113,7 +113,7 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## [06] CORE_PRINCIPLES
+## [06] CORE_DIRECTIVES
 
 <img src="assets/principles.svg" alt="Core principles - all kinds of AI, offline-first, gaming and 3D, bass and audio, Hungarian localization and PC hardware" width="100%">
 
