@@ -1,13 +1,67 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="RizzMonkey - local AI, offline-first web, 3D in the browser" width="100%">
+<img src="assets/hero.svg" alt="RizzMonkey - AI, programming, gaming and bass music" width="100%">
 
 <br>
 
-**Hungarian developer and open-source contributor** building local AI tools, offline-first web apps
-and hand-crafted 3D experiences that run anywhere - often from a single HTML file.
+**Hungarian developer and open-source contributor** exploring AI in every form - local models on my own
+hardware, frontier models, agents and inference - and building offline-first software, browser 3D and
+useful tools that keep working anywhere.
 
 </div>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🌌 Interest universe
+
+<p align="center">
+<img src="assets/interest-ai.svg" alt="AI Universe - local LLMs, frontier models, agents, inference and quantization" width="430">
+<img src="assets/interest-code.svg" alt="Programming - useful tools, browser 3D, offline apps and open-source quality" width="430">
+<img src="assets/interest-gaming.svg" alt="Gaming - strategy, tanks and co-op worlds" width="430">
+<img src="assets/interest-audio.svg" alt="Audio upscaling - restoring and enhancing sound" width="430">
+<img src="assets/interest-techno.svg" alt="Techno - driving, hypnotic, warehouse-sized energy" width="430">
+<img src="assets/interest-dubstep.svg" alt="Dubstep - heavy drops, deep bass and sound-system pressure" width="430">
+<img src="assets/interest-dnb.svg" alt="Drum and bass - fast breaks and rolling basslines" width="430">
+<img src="assets/interest-bass.svg" alt="Bass house and bass garage - UK garage swing and club-ready low end" width="430">
+</p>
+
+<img src="assets/signal.svg" alt="Music signal - techno, dubstep, drum and bass, bass house and bass garage" width="100%">
+
+<div align="center">
+
+**Techno · Dubstep · Drum & Bass · Bass House · Bass Garage** - if the low end is serious, I am interested.
+Audio upscaling and restoration included: squeezing more life, clarity and weight out of every track.
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🤖 AI, from local to frontier
+
+<img src="assets/neural.svg" alt="AI neural network - local inference, quantization, agents, GGUF and open models" width="100%">
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🖥️ Local AI**
+Open models on my own hardware: inference, quantization, context, speed and agents without the cloud.
+
+</td>
+<td width="33%" valign="top">
+
+**🚀 Frontier AI**
+New model releases, capabilities and tools - what is real, what is hype, and what can actually be built with it.
+
+</td>
+<td width="33%" valign="top">
+
+**🧪 Applied AI**
+Audio restoration, automation, coding assistants and small sharp tools that solve a real problem.
+
+</td>
+</tr>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -32,7 +86,7 @@ and hand-crafted 3D experiences that run anywhere - often from a single HTML fil
 
 ## 🛠️ Tech stack
 
-<img src="assets/stack.svg" alt="JavaScript, HTML/CSS, WebGL, Kotlin, Python, FASM, Local LLMs, GGUF, Docker, Git" width="100%">
+<img src="assets/stack.svg" alt="JavaScript, HTML/CSS, WebGL, Kotlin, Python, FASM, local LLMs, GGUF, Docker, Git, audio DSP and 3D" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -40,6 +94,8 @@ and hand-crafted 3D experiences that run anywhere - often from a single HTML fil
 
 Bringing quality Hungarian localization to tools I actually use - every string checked in context,
 against the consuming code, placeholders and official terminology.
+
+<img src="assets/timeline.svg" alt="Open-source contributions timeline - 7 merged pull requests and 3 in review" width="100%">
 
 ### ✅ Merged
 
@@ -69,8 +125,8 @@ against the consuming code, placeholders and official terminology.
 <tr>
 <td width="33%" valign="top">
 
-**🤖 Local AI**
-Open models running on my own hardware - inference, quantization and agents without the cloud.
+**🤖 All kinds of AI**
+Local, frontier, open, applied - models, agents, inference and the hardware that runs them.
 
 </td>
 <td width="33%" valign="top">
@@ -81,7 +137,7 @@ Software that keeps working with no connection, no account and no dependencies.
 </td>
 <td width="33%" valign="top">
 
-**🎮 3D in the browser**
+**🎮 Gaming & 3D**
 Games and models squeezed into single self-contained HTML files.
 
 </td>
@@ -89,14 +145,14 @@ Games and models squeezed into single self-contained HTML files.
 <tr>
 <td width="33%" valign="top">
 
-**🇭🇺 Hungarian localization**
-Making great open-source tools speak Hungarian, properly.
+**🔊 Bass music & audio**
+Techno, dubstep, drum & bass, bass house, bass garage - plus audio upscaling and restoration.
 
 </td>
 <td width="33%" valign="top">
 
-**🔧 Useful tools**
-Small, sharp utilities that solve a real problem well.
+**🇭🇺 Hungarian localization**
+Making great open-source tools speak Hungarian, properly.
 
 </td>
 <td width="33%" valign="top">
@@ -110,8 +166,4 @@ Squeezing maximum performance out of every watt and gigabyte.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-<div align="center">
-
-<sub>Built with single files, neon gradients and an unreasonable love of offline software.</sub>
-
-</div>
+<img src="assets/footer.svg" alt="Build useful things - fast, offline-capable, beautiful, checked twice" width="100%">
