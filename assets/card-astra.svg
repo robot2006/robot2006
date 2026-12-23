@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="222" viewBox="0 0 590 222" role="img" aria-label="Astra Black Hole">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050a18"/><stop offset="1" stop-color="#10122e"/></linearGradient>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#818cf8"/>
+<animate attributeName="x1" values="0;.3;0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="1;.7;1" dur="6s" repeatCount="indefinite"/></linearGradient>
+<pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#38bdf8" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="590" height="222" rx="20" fill="url(#bg)"/>
+<rect width="590" height="222" rx="20" fill="url(#g)"/>
+<circle cx="540" cy="18" r="105" fill="#818cf8" opacity=".13"/>
+<g transform="translate(478,30)"><g fill="none"><circle cx="42" cy="42" r="15" fill="#000" stroke="#fbbf24" stroke-width="3"/>
+<ellipse cx="42" cy="42" rx="40" ry="13" stroke="#f59e0b" stroke-width="4" stroke-dasharray="14 7" transform="rotate(-14 42 42)">
+<animateTransform attributeName="transform" type="rotate" values="-14 42 42;-6 42 42;-14 42 42" dur="5s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="42" cy="42" rx="31" ry="30" stroke="#818cf8" stroke-width="1.6" stroke-dasharray="3 8" opacity=".8"/></g></g>
+<text x="34" y="52" font-size="29" font-weight="800" fill="url(#ac)" font-family="Segoe UI, Helvetica, Arial, sans-serif">Astra Black Hole</text>
+<text x="34" y="80" font-size="15" letter-spacing="2.5" fill="#7dd3fc" font-family="Consolas, monospace">LIVE WALLPAPER</text>
+<text x="34" y="108" font-size="16.5" fill="#aebbd2" font-family="Segoe UI, Helvetica, Arial, sans-serif">A glowing black hole with an accretion disk as a</text><text x="34" y="132" font-size="16.5" fill="#aebbd2" font-family="Segoe UI, Helvetica, Arial, sans-serif">self-contained HTML live wallpaper, desktop and</text><text x="34" y="156" font-size="16.5" fill="#aebbd2" font-family="Segoe UI, Helvetica, Arial, sans-serif">mobile editions, fully offline.</text>
+<rect x="34" y="176" width="51" height="26" rx="13" fill="#f59e0b" fill-opacity=".13" stroke="#f59e0b" stroke-opacity=".55"/><text x="59" y="194" text-anchor="middle" font-size="13.5" fill="#e2e8f0" font-family="Consolas, monospace">HTML</text><rect x="94.8" y="176" width="67" height="26" rx="13" fill="#f59e0b" fill-opacity=".13" stroke="#f59e0b" stroke-opacity=".55"/><text x="128" y="194" text-anchor="middle" font-size="13.5" fill="#e2e8f0" font-family="Consolas, monospace">Canvas</text><rect x="172.0" y="176" width="92" height="26" rx="13" fill="#f59e0b" fill-opacity=".13" stroke="#f59e0b" stroke-opacity=".55"/><text x="218" y="194" text-anchor="middle" font-size="13.5" fill="#e2e8f0" font-family="Consolas, monospace">Wallpaper</text>
+<rect x="1" y="1" width="588" height="220" rx="20" fill="none" stroke="url(#ac)" stroke-width="1.6" opacity=".75"/>
+</svg>

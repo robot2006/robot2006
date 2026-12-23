@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="222" viewBox="0 0 590 222" role="img" aria-label="1-kb-calculator">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050a18"/><stop offset="1" stop-color="#10122e"/></linearGradient>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f472b6"/>
+<animate attributeName="x1" values="0;.3;0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="1;.7;1" dur="6s" repeatCount="indefinite"/></linearGradient>
+<pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#38bdf8" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="590" height="222" rx="20" fill="url(#bg)"/>
+<rect width="590" height="222" rx="20" fill="url(#g)"/>
+<circle cx="540" cy="18" r="105" fill="#f472b6" opacity=".13"/>
+<g transform="translate(478,30)"><g font-family="Consolas, monospace" font-size="34" font-weight="700"><text x="2" y="42" fill="#fbbf24">1KB</text><text x="8" y="76" font-size="17" fill="#94a3b8">FASM</text></g></g>
+<text x="34" y="52" font-size="29" font-weight="800" fill="url(#ac)" font-family="Segoe UI, Helvetica, Arial, sans-serif">1-kb-calculator</text>
+<text x="34" y="80" font-size="15" letter-spacing="2.5" fill="#7dd3fc" font-family="Consolas, monospace">ASSEMBLY &#183; ~1 KILOBYTE</text>
+<text x="34" y="108" font-size="16.5" fill="#aebbd2" font-family="Segoe UI, Helvetica, Arial, sans-serif">A working calculator written in FASM assembly,</text><text x="34" y="132" font-size="16.5" fill="#aebbd2" font-family="Segoe UI, Helvetica, Arial, sans-serif">squeezed into about one kilobyte.</text>
+<rect x="34" y="176" width="51" height="26" rx="13" fill="#fbbf24" fill-opacity=".13" stroke="#fbbf24" stroke-opacity=".55"/><text x="59" y="194" text-anchor="middle" font-size="13.5" fill="#e2e8f0" font-family="Consolas, monospace">FASM</text><rect x="94.8" y="176" width="84" height="26" rx="13" fill="#fbbf24" fill-opacity=".13" stroke="#fbbf24" stroke-opacity=".55"/><text x="137" y="194" text-anchor="middle" font-size="13.5" fill="#e2e8f0" font-family="Consolas, monospace">Assembly</text><rect x="188.39999999999998" y="176" width="51" height="26" rx="13" fill="#fbbf24" fill-opacity=".13" stroke="#fbbf24" stroke-opacity=".55"/><text x="214" y="194" text-anchor="middle" font-size="13.5" fill="#e2e8f0" font-family="Consolas, monospace">1 KB</text>
+<rect x="1" y="1" width="588" height="220" rx="20" fill="none" stroke="url(#ac)" stroke-width="1.6" opacity=".75"/>
+</svg>
