@@ -1,55 +1,55 @@
-```text
-RIZZMONKEY@SKYNET-CORE:~$ whoami
-Hungarian developer
-open-source contributor
-AI in every form
-CORE: ONLINE | MODE: SKYNET
-CLOUD DEPENDENCY: ZERO
-BASS: MAXIMUM
-```
+<p align="center">
+  <img src="assets/hero.svg?v=polished11" alt="RizzMonkey - Skynet core online, 8 merged, 2 in review" width="100%">
+</p>
 
-Exploring local models on my own hardware, frontier models, agents and
-inference - and building offline-first software, browser 3D and useful
-tools that keep working anywhere.
+<p align="center">
+  <strong>Hungarian developer · open-source contributor · AI in every form</strong><br>
+  Local models on my own hardware. Offline-first software. Serious low end.
+</p>
 
-## Interests
+<p align="center">
+  <code>CORE: ONLINE</code> <code>CLOUD DEPENDENCY: ZERO</code> <code>BASS: MAXIMUM</code>
+</p>
 
-- **Local AI** - open models on my own hardware: inference, quantization,
-  context, speed and agents without the cloud
-- **All AI** - frontier model releases, capabilities and tools: what is
-  real, what is hype, and what can actually be built with it
-- **Programming** - small sharp tools, offline-first apps, browser 3D
-- **Gaming** - strategy, tower defense, hand-built 3D vehicles
-- **Audio** - upscaling and restoration: more life, clarity and weight
-  out of every track
-- **Music** - techno, dubstep, drum and bass, bass house, bass garage.
-  If the low end is serious, I am interested.
+---
 
-## Projects
+## ◈ Interests
+
+| | |
+| --- | --- |
+| 🤖 **Local AI** | Open models on my own hardware - inference, quantization, context, speed and agents without the cloud |
+| 🧠 **All AI** | Frontier releases and tools - what is real, what is hype, and what can actually be built with it |
+| ⌨️ **Programming** | Small sharp tools, offline-first apps, browser 3D |
+| 🎮 **Gaming** | Strategy, tower defense, hand-built 3D vehicles |
+| 🔊 **Audio** | Upscaling and restoration - more life, clarity and weight out of every track |
+| 🎛️ **Music** | Techno · dubstep · drum and bass · bass house · bass garage |
+
+## ★ Projects
 
 | Project | What it is |
 | --- | --- |
-| ★ [Tank Tower Defense](https://github.com/robot2006/tank-tower-defense) | Offline card tower-defense game, 19 hand-built 3D units, single HTML file |
-| ★ [3D Models](https://github.com/robot2006/3d-models) | 19 self-contained single-file HTML 3D models |
-| ★ [BassPlayer](https://github.com/robot2006/BassPlayer) | Offline Android music player in Kotlin, v1.6.3 - EQ, sub-bass, live sub-frequency meter |
-| ★ [Photoform](https://github.com/robot2006/Photoform) | Rearranges every pixel of one image to resemble another - [live demo](https://robot2006.github.io/Photoform/) |
-| ★ [1-kb-calculator](https://github.com/robot2006/1-kb-calculator) | A calculator in FASM assembly in about one kilobyte |
+| ★ **[Tank Tower Defense](https://github.com/robot2006/tank-tower-defense)** | Offline card tower-defense game, 19 hand-built 3D units, single HTML file |
+| ★ **[3D Models](https://github.com/robot2006/3d-models)** | 19 self-contained single-file HTML 3D models |
+| ★ **[BassPlayer](https://github.com/robot2006/BassPlayer)** | Offline Android music player in Kotlin, **v1.6.3** - EQ, sub-bass, live sub-frequency meter |
+| ★ **[Photoform](https://github.com/robot2006/Photoform)** | Rearranges every pixel of one image to resemble another - [live demo](https://robot2006.github.io/Photoform/) |
+| ★ **[1-kb-calculator](https://github.com/robot2006/1-kb-calculator)** | A calculator in FASM assembly in about one kilobyte |
 
-## Tech
+## ⚙ Tech
 
 `JavaScript` `HTML/CSS` `WebGL` `Kotlin` `Python` `FASM` `local LLMs`
 `GGUF` `quantization` `agents` `inference` `Docker` `audio DSP` `3D`
 `Git` `offline-first` `localization` `PC hardware`
 
-## Open source
+## ◆ Open source
 
-Quality Hungarian localization for tools I actually use - every string
-checked in context, against the consuming code, placeholders and
-official terminology.
+> Quality Hungarian localization for tools I actually use - every string
+> checked in context, against the consuming code, placeholders and
+> official terminology.
 
-**8 merged · 2 in review**
+### **8 merged · 2 in review**
 
-### Merged
+<details>
+<summary><strong>★ Merged contributions (8)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
@@ -62,16 +62,20 @@ official terminology.
 | ★ **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
 | ★ **TwitchDropsMiner** | Missing Hungarian translations | [#1239](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) |
 
-### In review
+</details>
+
+<details>
+<summary><strong>◎ In review (2)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
 
+</details>
+
 ---
 
-```text
-Build useful things - fast,
-offline-capable, checked twice.
-```
+<p align="center">
+  <code>Build useful things - fast, offline-capable, checked twice.</code>
+</p>

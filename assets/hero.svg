@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1" viewBox="0 0 1 1"><rect width="1" height="1" fill="#0d1117"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="RizzMonkey, Skynet core online, 8 merged and 2 in review">
+<rect width="880" height="230" rx="22" fill="#050807"/>
+<rect x="1" y="1" width="878" height="228" rx="21" fill="none" stroke="#1d3a2a" stroke-width="2"/>
+<circle cx="52" cy="42" r="7" fill="#ff3b30"/><circle cx="78" cy="42" r="7" fill="#f5c542"/><circle cx="104" cy="42" r="7" fill="#2ee66b"/>
+<text x="140" y="49" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#7fa58c">RIZZMONKEY@SKYNET-CORE:~$ whoami</text>
+<text x="48" y="122" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="64" font-weight="700" letter-spacing="3" fill="#eafff0">RIZZ<tspan fill="#2ee66b">MONKEY</tspan></text>
+<text x="50" y="158" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#a9c8b2">LOCAL AI · OFFLINE-FIRST · BASS MAXIMUM</text>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" font-weight="700">
+<rect x="48" y="178" width="205" height="36" rx="18" fill="#0d2015" stroke="#2ee66b"/>
+<text x="150" y="201" text-anchor="middle" fill="#2ee66b">● CORE ONLINE</text>
+<rect x="268" y="178" width="285" height="36" rx="18" fill="#170d0d" stroke="#ff3b30"/>
+<text x="410" y="201" text-anchor="middle" fill="#ff6b61">8 MERGED · 2 IN REVIEW</text>
+</g>
+</svg>
