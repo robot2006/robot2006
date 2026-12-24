@@ -1,102 +1,60 @@
-<div align="center">
+```text
+RIZZMONKEY@SKYNET-CORE:~$ whoami
+Hungarian developer
+open-source contributor
+AI in every form
+CORE: ONLINE | MODE: SKYNET
+CLOUD DEPENDENCY: ZERO
+BASS: MAXIMUM
+```
 
-<img src="assets/hero.svg?v=8merged2review" alt="RizzMonkey Skynet core terminal - AI systems, offline software and bass music" width="100%">
+Exploring local models on my own hardware, frontier models, agents and
+inference - and building offline-first software, browser 3D and useful
+tools that keep working anywhere.
 
-<br>
+## Interests
 
-`Hungarian developer · open-source contributor · AI in every form`
+- **Local AI** - open models on my own hardware: inference, quantization,
+  context, speed and agents without the cloud
+- **All AI** - frontier model releases, capabilities and tools: what is
+  real, what is hype, and what can actually be built with it
+- **Programming** - small sharp tools, offline-first apps, browser 3D
+- **Gaming** - strategy, tower defense, hand-built 3D vehicles
+- **Audio** - upscaling and restoration: more life, clarity and weight
+  out of every track
+- **Music** - techno, dubstep, drum and bass, bass house, bass garage.
+  If the low end is serious, I am interested.
 
-<h3>Exploring local models on my own hardware, frontier models, agents and inference -<br>and building offline-first software, browser 3D and useful tools that keep working anywhere.</h3>
+## Projects
 
-`CORE: ONLINE` · `MODE: SKYNET` · `UPLINK: SECURE` · `CLOUD DEPENDENCY: ZERO` · `BASS: MAXIMUM`
+| Project | What it is |
+| --- | --- |
+| ★ [Tank Tower Defense](https://github.com/robot2006/tank-tower-defense) | Offline card tower-defense game, 19 hand-built 3D units, single HTML file |
+| ★ [3D Models](https://github.com/robot2006/3d-models) | 19 self-contained single-file HTML 3D models |
+| ★ [BassPlayer](https://github.com/robot2006/BassPlayer) | Offline Android music player in Kotlin, v1.6.3 - EQ, sub-bass, live sub-frequency meter |
+| ★ [Photoform](https://github.com/robot2006/Photoform) | Rearranges every pixel of one image to resemble another - [live demo](https://robot2006.github.io/Photoform/) |
+| ★ [1-kb-calculator](https://github.com/robot2006/1-kb-calculator) | A calculator in FASM assembly in about one kilobyte |
 
-</div>
+## Tech
 
-<img src="assets/divider.svg" alt="" width="100%">
+`JavaScript` `HTML/CSS` `WebGL` `Kotlin` `Python` `FASM` `local LLMs`
+`GGUF` `quantization` `agents` `inference` `Docker` `audio DSP` `3D`
+`Git` `offline-first` `localization` `PC hardware`
 
-## [01] INTEREST_MATRIX
+## Open source
 
-<img src="assets/interests.svg" alt="Interests - local AI, all AI, programming, gaming, audio upscaling, techno, dubstep, drum and bass, bass house and bass garage" width="100%">
+Quality Hungarian localization for tools I actually use - every string
+checked in context, against the consuming code, placeholders and
+official terminology.
 
-<img src="assets/signal.svg" alt="Bass signal - techno, dubstep, drum and bass, bass house and bass garage" width="100%">
+**8 merged · 2 in review**
 
-<div align="center">
-
-**Techno · Dubstep · Drum & Bass · Bass House · Bass Garage** - if the low end is serious, I am interested.
-Audio upscaling and restoration included: more life, clarity and weight out of every track.
-
-</div>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## [02] AI_CORE // NEURAL_SYSTEMS
-
-<img src="assets/neural.svg" alt="AI core neural map - input, quantization, inference, agents and output" width="100%">
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**LOCAL AI**
-
-Open models on my own hardware: inference, quantization, context, speed and agents without the cloud.
-
-</td>
-<td width="33%" valign="top">
-
-**FRONTIER AI**
-
-New model releases, capabilities and tools - what is real, what is hype, and what can actually be built with it.
-
-</td>
-<td width="33%" valign="top">
-
-**APPLIED AI**
-
-Audio restoration, automation, coding assistants and small sharp tools that solve a real problem.
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## [03] DEPLOYED_PROJECTS
-
-<p align="center">
-<a href="https://github.com/robot2006/tank-tower-defense"><img src="assets/card-tank.svg" alt="Tank Tower Defense - offline card tower-defense game with 19 hand-built 3D units" width="430"></a>
-<a href="https://github.com/robot2006/3d-models"><img src="assets/card-models.svg" alt="3D Models - 19 self-contained single-file HTML 3D models" width="430"></a>
-<a href="https://github.com/robot2006/Photoform"><img src="assets/card-photoform.svg" alt="Photoform - rearranges every pixel of one image to resemble another" width="430"></a>
-<a href="https://github.com/robot2006/BassPlayer"><img src="assets/card-bassplayer.svg" alt="BassPlayer - offline Android music player in Kotlin" width="430"></a>
-<a href="https://github.com/robot2006/1-kb-calculator"><img src="assets/card-calculator.svg" alt="1-kb-calculator - a calculator in FASM assembly in about one kilobyte" width="430"></a>
-</p>
-
-<div align="center">
-
-★ `FEATURED:` [Photoform demo](https://robot2006.github.io/Photoform/) · [Tank Tower Defense](https://github.com/robot2006/tank-tower-defense) · [3D Models](https://github.com/robot2006/3d-models) · [BassPlayer](https://github.com/robot2006/BassPlayer)
-
-</div>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## [04] TECH_LOADOUT
-
-<img src="assets/stack.svg" alt="JavaScript, HTML/CSS, WebGL, Kotlin, Python, FASM, local LLMs, GGUF, quantization, agents, inference, Docker, audio DSP, 3D, Git, offline-first, localization and PC hardware" width="100%">
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## [05] OPEN_SOURCE_LOG
-
-<h3>Bringing quality Hungarian localization to tools I actually use - every string checked in context, against the consuming code, placeholders and official terminology.</h3>
-
-<img src="assets/timeline.svg?v=8merged2review" alt="Open-source contribution log - 8 merged pull requests and 2 in review" width="100%">
-
-## `[OK] MERGED`
+### Merged
 
 | Project | Contribution | PR |
 | --- | --- | --- |
 | ★ **PolyStrata** | Full Hungarian web UI | [#684](https://github.com/simplexai-labs/PolyStrata/pull/684) |
-| ★ **PolyStrata** | Hungarian README, shipped in v0.2.20-poly.16 | [#812](https://github.com/simplexai-labs/PolyStrata/pull/812) |
+| ★ **PolyStrata** | Hungarian README | [#812](https://github.com/simplexai-labs/PolyStrata/pull/812) |
 | ★ **DashBeam** | Complete Hungarian translation | [#398](https://github.com/tonyantony300/dashbeam/pull/398) |
 | ★ **cleanyourtv** | Hungarian README | [#4947](https://github.com/Gathin23/cleanyourtv/pull/4947) |
 | ★ **Win11Debloat** | Full Hungarian (hu-HU) translation | [#934](https://github.com/Raphire/Win11Debloat/pull/934) |
@@ -104,19 +62,16 @@ Audio restoration, automation, coding assistants and small sharp tools that solv
 | ★ **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
 | ★ **TwitchDropsMiner** | Missing Hungarian translations | [#1239](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) |
 
-## `[..] IN_REVIEW`
+### In review
 
 | Project | Contribution | PR |
 | --- | --- | --- |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
-## [06] CORE_DIRECTIVES
-
-<img src="assets/principles.svg" alt="Core principles - all kinds of AI, offline-first, gaming and 3D, bass and audio, Hungarian localization and PC hardware" width="100%">
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<img src="assets/footer.svg" alt="Build useful things - fast, offline-capable, checked twice" width="100%">
+```text
+Build useful things - fast,
+offline-capable, checked twice.
+```
