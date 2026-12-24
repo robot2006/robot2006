@@ -28,8 +28,8 @@
 
 | Project | What it is |
 | --- | --- |
-| ★ **[Tank Tower Defense](https://github.com/robot2006/tank-tower-defense)** | Offline card tower-defense game, 19 hand-built 3D units, single HTML file |
-| ★ **[3D Models](https://github.com/robot2006/3d-models)** | 19 self-contained single-file HTML 3D models |
+| ★ **[Tank Tower Defense](https://github.com/robot2006/tank-tower-defense)** | Offline card tower-defense game, 20 hand-built 3D units, single HTML file |
+| ★ **[3D Models](https://github.com/robot2006/3d-models)** | 20 self-contained single-file HTML 3D models |
 | ★ **[BassPlayer](https://github.com/robot2006/BassPlayer)** | Offline Android music player in Kotlin, **v1.6.3** - EQ, sub-bass, live sub-frequency meter |
 | ★ **[Photoform](https://github.com/robot2006/Photoform)** | Rearranges every pixel of one image to resemble another - [live demo](https://robot2006.github.io/Photoform/) |
 | ★ **[1-kb-calculator](https://github.com/robot2006/1-kb-calculator)** | A calculator in FASM assembly in about one kilobyte |
