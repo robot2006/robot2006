@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=polished11" alt="RizzMonkey - Skynet core online, 8 merged, 2 in review" width="100%">
+  <img src="assets/hero.svg?v=polished12" alt="RizzMonkey - Skynet core online, 8 merged, 3 in review" width="100%">
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@
 > checked in context, against the consuming code, placeholders and
 > official terminology.
 
-### **8 merged · 2 in review**
+### **8 merged · 3 in review**
 
 <details>
 <summary><strong>★ Merged contributions (8)</strong></summary>
@@ -67,10 +67,11 @@
 </details>
 
 <details>
-<summary><strong>◎ In review (2)</strong></summary>
+<summary><strong>◎ In review (3)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
+| **Miniflux** | Full Hungarian (hu_HU) translation | [#4823](https://github.com/miniflux/v2/pull/4823) |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
 
