@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=polished12" alt="RizzMonkey - Skynet core online, 8 merged, 3 in review" width="100%">
+  <img src="assets/hero.svg?v=9merged2review" alt="RizzMonkey - Skynet core online, 9 merged, 2 in review" width="100%">
 </p>
 
 <p align="center">
@@ -48,10 +48,10 @@
 > checked in context, against the consuming code, placeholders and
 > official terminology.
 
-### **8 merged · 3 in review**
+### **9 merged · 2 in review**
 
 <details>
-<summary><strong>★ Merged contributions (8)</strong></summary>
+<summary><strong>★ Merged contributions (9)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
@@ -63,15 +63,15 @@
 | ★ **PE-bear** | Full Hungarian translation | [#88](https://github.com/hasherezade/pe-bear/pull/88) |
 | ★ **basalt** | Hungarian web UI locale | [#2827](https://github.com/jesdga95/basalt/pull/2827) |
 | ★ **TwitchDropsMiner** | Missing Hungarian translations | [#1239](https://github.com/DevilXD/TwitchDropsMiner/pull/1239) |
+| ★ **Miniflux** | Full Hungarian (hu_HU) translation | [#4823](https://github.com/miniflux/v2/pull/4823) |
 
 </details>
 
 <details>
-<summary><strong>◎ In review (3)</strong></summary>
+<summary><strong>◎ In review (2)</strong></summary>
 
 | Project | Contribution | PR |
 | --- | --- | --- |
-| **Miniflux** | Full Hungarian (hu_HU) translation | [#4823](https://github.com/miniflux/v2/pull/4823) |
 | **MarkText** | Full Hungarian localization | [#6319](https://github.com/marktext/marktext/pull/6319) |
 | **VERT** | Full Hungarian translation | [#294](https://github.com/VERT-sh/VERT/pull/294) |
 
