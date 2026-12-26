@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=9merged2review" alt="RizzMonkey - Skynet core online, 9 merged, 2 in review" width="100%">
+  <img src="assets/hero-9merged2review.svg" alt="RizzMonkey - Skynet core online, 9 merged, 2 in review" width="100%">
 </p>
 
 <p align="center">
